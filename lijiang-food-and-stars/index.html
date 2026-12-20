@@ -196,6 +196,39 @@ body{background:white;color:black}.wrap{padding:0}header,.poster,nav,.actions,.p
 .hero,.ticket,.packing,.route{display:block;background:white;color:#111;border:0;box-shadow:none;padding:0;margin:6px 0}.ticketHead{display:block}.steps{display:block}.steps article{border:0;padding:5px 0}.steps article:before,.rail span+span:before{display:none}.steps p,.steps h3,.packing strong,.rail,.nutrition,#outcome{color:#111}
 }
 </style>
+<style id="lijiang-editorial">
+:root{--bg:#111a27;--ink:#fff3df;--gold:#f3c689;--aqua:#afd7cd;--line:#425166}
+body{background:#111a27}
+header{min-height:74px;border-bottom:1px solid #334154;margin-bottom:18px}
+nav{gap:clamp(11px,2.5vw,29px)}
+.hero{display:block;background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
+.hero .poster{display:flex;align-items:flex-end;min-height:clamp(410px,44vw,570px);padding:clamp(25px,5vw,74px);background:#19263a;border:1px solid #465671;border-radius:22px;box-shadow:0 18px 55px #080d1655}
+.hero .heroart{z-index:-2;object-position:center 64%}
+.hero .poster:before{background:linear-gradient(90deg,#091423f5 0%,#111c2dd9 27%,#111c2d24 75%),linear-gradient(0deg,#091321cf,transparent 65%)}
+.hero .posterText{height:auto;max-width:660px}
+.hero .poster h1{font-size:clamp(3.3rem,7.1vw,6.5rem);line-height:1.04;margin:.23em 0 .21em;letter-spacing:.035em;text-wrap:balance}
+.hero .poster h1 span{color:#f7d09d}.hero .poster p{max-width:34ch}
+.hero .hero-note{font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.6;color:#fff0d7}
+.hero-buttons{display:flex;gap:11px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.hero-buttons a{text-shadow:none;display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:8px 19px;border:1px solid #edcb9270;border-radius:9px;color:#fff4df;text-decoration:none;font-weight:650;background:#101b2d91}
+.hero-buttons a:first-child{background:#f3ca91;color:#192236;border-color:#f3ca91}
+.hero .hero-credit{margin-top:18px;font-size:.8rem;color:#e7d7c1}
+.hero .ticket{margin-top:20px;border-radius:16px;border:1px solid #e6cda8;background:#ffefd7;padding:clamp(16px,2.9vw,34px)}
+.hero .ticket details>summary{cursor:pointer;min-height:44px;display:list-item;padding:10px 0;color:#392b25;font-weight:680}
+.hero .ticket details>summary:focus-visible{outline:3px solid #9e421f;outline-offset:2px}
+.hero .ticket #liveBrief{margin-top:7px}
+.hero .ticket .actions{margin-top:9px}
+@media(max-width:640px){
+  header{min-height:61px;margin-bottom:11px} nav a{font-size:.85rem}
+  .hero .poster{min-height:390px;border-radius:16px;padding:24px 19px}
+  .hero .heroart{object-position:65% 55%}
+  .hero .poster:before{background:linear-gradient(0deg,#091423fa,#0a1528ad 55%,#0a152825),linear-gradient(90deg,#101b2d71,transparent 76%)}
+  .hero .poster h1{font-size:clamp(2.55rem,10vw,4rem)}
+  .hero-buttons{margin-top:16px}.hero-buttons a{padding-inline:12px}
+  .hero .hero-credit{margin-top:13px}.hero .ticket{margin-top:13px}
+}
+@media print{.hero .poster{display:none}.hero .ticket{background:white;border:0}.hero .ticket details{display:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#planner">跳到行程单</a>
@@ -209,11 +242,17 @@ body{background:white;color:black}.wrap{padding:0}header,.poster,nav,.actions,.p
 <section class="hero" aria-label="丽江冬夜行程规划">
 <div class="poster"><img class="heroart" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NDAgNTkwIiBmaWxsPSJub25lIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0ic2t5IiB4MT0iMTkwIiB5MT0iNjAiIHgyPSI4MTAiIHkyPSI1NzAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjMTYyNDNlIi8+PHN0b3Agb2Zmc2V0PSIuNTIiIHN0b3AtY29sb3I9IiMyMjRhNWIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM2MzM5NDciLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBlYWsiIHgxPSI1NjAiIHkxPSIxNTAiIHgyPSI1OTAiIHkyPSIzOTAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjZDdlMGQwIi8+PHN0b3Agb2Zmc2V0PSIuNDgiIHN0b3AtY29sb3I9IiM4MTljYTUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyNTQ1NTYiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9Imdsb3ciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmMWJhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYzA4MzU5Ii8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJ3YXRlciIgeDE9IjYyMCIgeTE9IjQwMCIgeDI9IjYyMCIgeTI9IjU5MCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiMyNzRkNTQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNTI5MzciLz48L2xpbmVhckdyYWRpZW50Pgo8cGF0dGVybiBpZD0id2VmdCIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTAgMmg2TTIgMHY2IiBzdHJva2U9IiNmZmUxYWUiIHN0cm9rZS1vcGFjaXR5PSIuMDc1IiBzdHJva2Utd2lkdGg9Ii40Ii8+PC9wYXR0ZXJuPgo8cGF0dGVybiBpZD0idGlsZSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjgiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxwYXRoIGQ9Ik0wIDFoMTRNMiAxcTQgNyA4IDBNOCA4cTQtNyA4IDAiIHN0cm9rZT0iI2M4OGY3NSIgb3BhY2l0eT0iLjMiIHN0cm9rZS13aWR0aD0iLjciLz48L3BhdHRlcm4+CjxnIGlkPSJzdGFyIj48cGF0aCBkPSJNMC03IDEuMi0xLjIgNyAwIDEuMiAxLjIgMCA3LTEuMiAxLjItNyAwLTEuMi0xLjJaIiBmaWxsPSIjZmZkZWEwIi8+PC9nPgo8ZyBpZD0iaG9tZSI+PHBhdGggZD0iTTEwIDMyaDk0djQ5SDEweiIgZmlsbD0iIzUyMmUzNyIvPjxwYXRoIGQ9Ik0yNSA0MWgxMnYyMkgyNXptMjUgMGgxMnYyMkg1MHptMjUgMGgxMnYyMkg3NXoiIGZpbGw9InVybCgjZ2xvdykiIG9wYWNpdHk9Ii44MiIvPjxwYXRoIGQ9Ik0wIDM1cTI3LTggNTYtMzQgMjggMjcgNTggMzRoLThsLTQtMkgxMGwtNSAyWiIgZmlsbD0iIzJjMjkzNyIvPjxwYXRoIGQ9Ik0wIDM1cTI3LTggNTYtMzQgMjggMjcgNTggMzRoLThsLTQtMkgxMGwtNSAyWiIgZmlsbD0idXJsKCN0aWxlKSIvPjxwYXRoIGQ9Ik00IDM0aDEwNiIgc3Ryb2tlPSIjYzI3ZjY1IiBvcGFjaXR5PSIuNjUiLz48L2c+CjwvZGVmcz4KPHBhdGggZD0iTTAgMGg5NDB2NTkwSDB6IiBmaWxsPSJ1cmwoI3NreSkiLz48cGF0aCBkPSJNMCAwaDk0MHY1OTBIMHoiIGZpbGw9InVybCgjd2VmdCkiLz4KPGcgb3BhY2l0eT0iLjYyIiBzdHJva2U9IiNkZmNmOWMiIHN0cm9rZS13aWR0aD0iMSI+PHBhdGggZD0ibTY3OSA5MiA1NiA0NiA4NC02OG0tODQgNjggMzUgNDIgNjgtMzMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgNiIvPjxwYXRoIGQ9Ik02MjYgODFxNzAgMTkgMTE4IDY5bS03MS04MXE1MyAyNCA5MyA3NSIgb3BhY2l0eT0iLjIzIi8+PC9nPgo8Zz48dXNlIGhyZWY9IiNzdGFyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2NzkgOTIpIHNjYWxlKC42MykiLz48dXNlIGhyZWY9IiNzdGFyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MzUgMTM4KSIvPjx1c2UgaHJlZj0iI3N0YXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgxOSA3MCkgc2NhbGUoLjY2KSIvPjx1c2UgaHJlZj0iI3N0YXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDc3MCAxODApIHNjYWxlKC41NikiLz48dXNlIGhyZWY9IiNzdGFyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4MzggMTQ3KSBzY2FsZSguNzkpIi8+PHVzZSBocmVmPSIjc3RhciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTIyIDgxKSBzY2FsZSguNTUpIi8+PHVzZSBocmVmPSIjc3RhciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODk0IDg5KSBzY2FsZSguNTQpIi8+PHVzZSBocmVmPSIjc3RhciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTg0IDQxKSBzY2FsZSguNTMpIi8+PC9nPgo8ZyBmaWxsPSIjZmZlOGFkIiBvcGFjaXR5PSIuNyI+PGNpcmNsZSBjeD0iNzAiIGN5PSI1OSIgcj0iMS4yIi8+PGNpcmNsZSBjeD0iMzAxIiBjeT0iMTAxIiByPSIxLjUiLz48Y2lyY2xlIGN4PSI0ODIiIGN5PSIxNjAiIHI9IjEiLz48Y2lyY2xlIGN4PSI2MTYiIGN5PSIxMzEiIHI9IjEuNSIvPjxjaXJjbGUgY3g9IjY2MSIgY3k9IjIwMyIgcj0iMSIvPjxjaXJjbGUgY3g9Ijg4NyIgY3k9IjE4OSIgcj0iMS40Ii8+PGNpcmNsZSBjeD0iNzgwIiBjeT0iMTA0IiByPSIxLjUiLz48Y2lyY2xlIGN4PSI4NjMiIGN5PSI0OCIgcj0iMS44Ii8+PGNpcmNsZSBjeD0iNDUwIiBjeT0iNTMiIHI9IjEuMyIvPjxjaXJjbGUgY3g9IjY1MyIgY3k9IjQ4IiByPSIxLjIiLz48Y2lyY2xlIGN4PSI5MTIiIGN5PSIxMjAiIHI9IjEuMiIvPjwvZz4KPGNpcmNsZSBjeD0iODQzIiBjeT0iNTIiIHI9IjI0IiBmaWxsPSIjZjdjNjg2IiBvcGFjaXR5PSIuMTIiLz48cGF0aCBkPSJNODUwIDM1YTE3IDE3IDAgMSAwIDExIDIzIDE2IDE2IDAgMCAxLTExLTIzWiIgZmlsbD0iI2ZmZDE5NSIvPgo8cGF0aCBkPSJtMCAzNTUgMjE4LTk5IDEwMiAyNSA3MS05MyAzMyAyMyA0OS04MyAxNiAzMSAyOS01NCAzOCA2MSAyMy0xNCA0MiA0OCAzMS0xNiAyMiAzMiA2Ni0xMyA0MSAzNiAzNy0yMiAxMjIgNjV2MTMwSDBaIiBmaWxsPSJ1cmwoI3BlYWspIi8+CjxwYXRoIGQ9Im0zMjAgMjgxIDcxLTkzIDMzIDIzIDQ5LTgzIDE2IDMxIDI5LTU0IDM4IDYxIDIzLTE0IDQyIDQ4IDMxLTE2IDIyIDMyLTEzMS00MC0xNCA1Mi0yMC01Mi0yNSAyNS0xOC0xNS00NyA2My0zNy0xOVoiIGZpbGw9IiNkY2U2ZDkiIG9wYWNpdHk9Ii43OCIvPgo8cGF0aCBkPSJtNTA2IDEyNi0yMCA5MS0yOCAzMyAxMS0zOCAxMy0xMVptMTcgOSAxOCAxMDIgNTMgMzctMzctNDctOC00NVoiIGZpbGw9IiM0MjY5NzgiIG9wYWNpdHk9Ii42Ii8+CjxwYXRoIGQ9Ik0wIDQxNlExODEgMzY0IDI5NiAzOThxMTAwLTIzIDE4MC0xMyA5MS00MSAxNzktMjIgMTMzLTQ0IDI4NS0xNnYyNDNIMFoiIGZpbGw9InVybCgjd2F0ZXIpIi8+CjxnIG9wYWNpdHk9Ii40OCIgc3Ryb2tlPSIjODJhYTllIj48cGF0aCBkPSJNMzcwIDQ1OHExNjMtMjggMzM1LTEzdDIzNS0zMk0zNDggNDc1cTE1Ny0yNiAzNDAtOXQyNTItMzJNMzI2IDQ5MnExNzgtMjIgMzU0LTExdDI2MC0yOU0yOTMgNTExcTE5Ny0xOSA0MDMtMTJ0MjQ0LTMwTTI1MyA1MjlxMjI2LTE5IDQ1MS0xMXQyMzYtMjYiLz48cGF0aCBkPSJNNTk1IDM5Nmg0M20tOTUgMTdoOTNtNjEtMzJoMzFtNzggMjNoNzhtLTM3NCA1Mmg4MyIgc3Ryb2tlPSIjZTNiNjdhIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MDMgMzYwKSBzY2FsZSgxLjEzKSI+PHVzZSBocmVmPSIjaG9tZSIvPjx1c2UgaHJlZj0iI2hvbWUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDg0IDIyKSBzY2FsZSguNzYpIi8+PHVzZSBocmVmPSIjaG9tZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQwIDExKSBzY2FsZSguOTcpIi8+PHVzZSBocmVmPSIjaG9tZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjIyIDMyKSBzY2FsZSguODMpIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2NjEgNDAwKSI+PGVsbGlwc2UgY3g9Ijc3IiBjeT0iMTQxIiByeD0iMTAwIiByeT0iMTYiIGZpbGw9IiMxMTE3MjUiIG9wYWNpdHk9Ii41NSIvPjxwYXRoIGQ9Ik05IDEwNXEtMTAgMC0xMS0xMXQyNS0xM20xMjAgMjRxMjMgMCAyNC0xMnQtMjUtMTIiIHN0cm9rZT0iI2Q5ODU1MiIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHBhdGggZD0iTTEwIDg5cTkgNTcgNjcgNTd0NjgtNTciIGZpbGw9IiM4YzQ5M2IiIHN0cm9rZT0iI2RlOTM2MCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3g9Ijc3IiBjeT0iODkiIHJ4PSI2OSIgcnk9IjIyIiBmaWxsPSIjZTZhMjY3Ii8+PGVsbGlwc2UgY3g9Ijc3IiBjeT0iODkiIHJ4PSI2MyIgcnk9IjE3IiBmaWxsPSIjNTEyZTM2Ii8+PHBhdGggZD0ibTI3IDg4IDEyLTEyIDE0IDcgMTktNSAxMSAxMiAxOS0xMSAyMCAxMC0xMyAxMS00NC0zLTIyIDJaIiBmaWxsPSIjY2E4MjViIi8+PHBhdGggZD0iTTM5IDk0cTExLTIwIDIzLTJtMjggN3ExMS0xOSAxOS02IiBzdHJva2U9IiM4Y2IxNzUiIHN0cm9rZS13aWR0aD0iNCIvPjxnIHN0cm9rZT0iI2ZmZTNiNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNjIiPjxwYXRoIGQ9Ik01MyA3MXEtMTItMTEgMi0yNHQwLTIyIi8+PHBhdGggZD0iTTc2IDY4cTE4LTEzIDMtMjl0NS0zMCIvPjxwYXRoIGQ9Ik0xMDIgNzBxLTE1LTEwLTMtMjN0My0yMCIvPjwvZz48L2c+CjxyZWN0IHg9IjEyIiB5PSIxMiIgd2lkdGg9IjkxNiIgaGVpZ2h0PSI1NjYiIHJ4PSIxMyIgc3Ryb2tlPSIjZmZlM2I2IiBvcGFjaXR5PSIuMjkiLz48cmVjdCB4PSIyMSIgeT0iMjEiIHdpZHRoPSI4OTgiIGhlaWdodD0iNTQ4IiByeD0iMTAiIHN0cm9rZT0iI2ZmZTNiNiIgb3BhY2l0eT0iLjE1Ii8+Cjwvc3ZnPgo=" alt="" fetchpriority="high"><div class="posterText">
 <div class="eyebrow"><span aria-hidden="true">✦</span> 云南观星与美食地图 · 丽江篇</div>
-<h1>一口云南<span>，</span><br>一夜<span>星空。</span></h1>
-<p id="nightLede">今晚，先去大研古城吃饭。</p>
+<h1>丽江<span>冬夜</span></h1>
+<p id="nightLede" class="hero-note">今晚，先去大研古城吃饭。</p>
+<div class="hero-buttons"><a href="#itinerary">看一晚怎么走 <span aria-hidden="true">↘</span></a><a href="#trip-tune">调整行程</a></div>
+<p class="hero-credit">主创：圆酱，一个云南的超可爱的营养师</p>
 </div></div>
 <div id="planner" class="ticket" tabindex="-1">
 <div class="ticketHead"><h2>丽江冬夜行程单</h2><span>手选情景，非预报</span></div>
+<div id="liveBrief" aria-live="polite" aria-atomic="true">
+<p id="outcome">古城晚饭，文笔海看星</p><p id="oneLine">腊排骨配热蔬菜。先确认营地开放和往返车辆。</p>
+</div>
+<details id="trip-tune"><summary>要换个方案？按天气、同行人和目的地调整</summary>
 <fieldset id="weather"><legend class="srOnly">选择天气情景</legend>
 <label><input type="radio" name="sky" value="clear" checked><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16A9 9 0 0 1 8 4a9 9 0 1 0 12 12z"/><path d="m17 3 1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/></svg>晴空</span></label>
 <label><input type="radio" name="sky" value="cloud"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18h12a4 4 0 0 0 0-8 6 6 0 0 0-12-1 4.5 4.5 0 0 0 0 9Z"/></svg>多云</span></label>
@@ -223,15 +262,12 @@ body{background:white;color:black}.wrap{padding:0}header,.poster,nav,.actions,.p
 <label><span>晚餐口味</span><select id="preference"><option value="local">尝本地风味</option><option value="light">清淡一点</option></select></label>
 <label class="full"><span>原计划</span><select id="spot"><option value="wenbi">大研古城往返文笔海</option><option value="gao">古城出发，拟住高美古</option><option value="lugo">已在泸沽湖住宿</option><option value="old">大研古城，不出城</option></select></label>
 </div>
-<div class="perforation"></div>
-<div id="liveBrief" aria-live="polite" aria-atomic="true">
-<p id="outcome">古城晚饭，文笔海看星</p><p id="oneLine">腊排骨配热蔬菜。先确认营地开放和往返车辆。</p>
-</div>
+</details>
 <div class="actions"><a class="primary" href="#itinerary" id="showTrip">看完整行程</a><button class="quiet" id="copy" type="button">复制行程</button></div>
 <div id="copystatus" role="status"></div><textarea id="fallback" aria-label="可手动复制的完整行程" readonly hidden></textarea>
 </div></section>
 <section id="itinerary" class="route" tabindex="-1" aria-labelledby="routeTitle">
-<div class="titleRow"><h2 id="routeTitle">从大研古城出发</h2><a class="return" href="#planner">换个方案</a></div>
+<div class="titleRow"><h2 id="routeTitle">从大研古城出发</h2><a class="return" href="#trip-tune">换个方案</a></div>
 <div id="stops" class="rail" aria-label="路线"><span>大研古城</span><span>文笔海营地</span><span>返回古城</span></div>
 <div class="steps" id="steps">
 <article><h3>晚饭</h3><p>在大研古城吃腊排骨，配米饭和热蔬菜。</p></article>
@@ -486,6 +522,9 @@ $('starChart').addEventListener('click',e=>{
 $('resetStars').addEventListener('click',()=>lightStars());
 plan();showPoint(state.actual,'all',false);
 
+</script>
+<script>
+(function(){function reveal(){if(location.hash==='#trip-tune'){document.getElementById('trip-tune').open=true}}document.querySelectorAll('a[href="#trip-tune"]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('trip-tune').open=true})});window.addEventListener('hashchange',reveal);reveal()})();
 </script>
 </body>
 </html>
