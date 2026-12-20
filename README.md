@@ -54,7 +54,11 @@
 
 ## 如何体验
 
-下载本仓库（`Code` → `Download ZIP`），解压后用浏览器打开对应目录中的 `index.html`。上方链接用于查看仓库中的源文件，并非已上线的网页预览。
+**[打开云南文旅在线体验站](https://runyuan-wang.github.io/yunnan-travel-demos/)** · 统一首页，点击作品即可进入。
+
+直接体验：[花氧云南](https://runyuan-wang.github.io/yunnan-travel-demos/huayang-yunnan/) · [滇池慢游](https://runyuan-wang.github.io/yunnan-travel-demos/dianchi-slow-travel/) · [食物观星](https://runyuan-wang.github.io/yunnan-travel-demos/lijiang-food-and-stars/)
+
+也可以下载本仓库（`Code` → `Download ZIP`），解压后用浏览器打开根目录的 `index.html` 或对应作品目录中的 `index.html`。各作品介绍下方保留源文件链接。
 
 这些作品是文旅交互设计原型，不替代实时天气预警、现场交通安排、导航、医疗建议或安全判断。实际出行请以当日天气、景区和运营方公告为准；没有接入的监测数据不会被当作实测数据。
 
